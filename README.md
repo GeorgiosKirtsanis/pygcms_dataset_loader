@@ -1,6 +1,12 @@
 # Py-GC/MS Dataset Loader
 
-Python-based dataset loader for Py-GC/MS bacterial species dataset stored in HDF5 format.
+Python-based dataset loader for Py-GC/MS dataset of bacterial species stored in HDF5 format.
+
+
+
+---
+
+
 
 ## Dataset Information
 
@@ -10,6 +16,12 @@ Python-based dataset loader for Py-GC/MS bacterial species dataset stored in HDF
 * **Source:** Zenodo
 * **DOI:** [https://doi.org/10.5281/zenodo.19659865](https://doi.org/10.5281/zenodo.19659865)
 * **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+
+
+---
+
+
 
 ## Main Script Features
 
@@ -23,6 +35,12 @@ Python-based dataset loader for Py-GC/MS bacterial species dataset stored in HDF
 - Visualize random chromatogram samples
 - Return ready-to-use arrays (X, y) for ML/DL pipelines
 
+
+
+---
+
+
+
 ## File Structure
 
 ```bash
@@ -35,14 +53,22 @@ pygcms_dataset_loader/
 │
 ├── main.py
 ├── requirements.txt
-├── py_gc_ms_bacterial_species_dataset_v1.h5  ← HD5F dataset file must be placed here
+├── py_gc_ms_dataset_bacterial_species_v1.h5  ← HD5F dataset file must be placed here
 ├── .gitignore
 └── README.md
 ```
 
+
+
 ---
 
-## Conda Environment Setup
+
+
+## Conda Environment Setup 
+
+1. Download Anaconda ([https://anaconda.org/](https://anaconda.org/))
+2. Open Anaconda Prompt
+3. Run the following commands
 
 ```bash
 # create environment
@@ -51,7 +77,11 @@ conda create -n pygcms_env python=3.10
 conda activate pygcms_env
 ```
 
+
+
 ---
+
+
 
 ## Requiremets Installation
 
@@ -62,7 +92,11 @@ cd path/to/pygcms_dataset_loader
 pip install -r requirements.txt
 ```
 
+
+
 ---
+
+
 
 ## Usage
 
@@ -71,12 +105,18 @@ pip install -r requirements.txt
 python main.py
 ```
 
+
+
 ---
 
-## Contributors
+
+
+## Developers
 
 * Georgios Kirtsanis, [https://github.com/GeorgiosKirtsanis](https://github.com/GeorgiosKirtsanis)
 * Georgios Dolias, [https://github.com/GeorgiosDolias](https://github.com/GeorgiosDolias)
 * Konstantinos Ioannidis, [https://github.com/kioannid-iti](https://github.com/kioannid-iti)
+
+
 
 ---

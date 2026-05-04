@@ -4,7 +4,7 @@ import sys
 from pygcms_dataset import GCMSDatasetLoader, plot_random_sample
 
 
-def main(path: str = "./py_gc_ms_bacterial_species_dataset_v1.h5", verbose: bool = True):
+def main(path: str = "./py_gc_ms_dataset_bacterial_species_v1.h5", verbose: bool = True):
 
     # PATH CHECK
     path = Path(path)
